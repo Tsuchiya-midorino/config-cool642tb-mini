@@ -26,6 +26,31 @@
             bindings = <&kp LANG1>;
             key-positions = <18 19>;
         };
+
+        left {
+            bindings = <&mkp MB1>;
+            key-positions = <18 19>;
+        };
+
+        right {
+            bindings = <&mkp RCLK>;
+            key-positions = <19 20>;
+        };
+
+        middle {
+            bindings = <&mkp MCLK>;
+            key-positions = <20 18>;
+        };
+
+        back {
+            bindings = <&mkp MB4>;
+            key-positions = <18 17>;
+        };
+
+        forward {
+            bindings = <&mkp MB5>;
+            key-positions = <21 20>;
+        };
     };
 
     behaviors {
