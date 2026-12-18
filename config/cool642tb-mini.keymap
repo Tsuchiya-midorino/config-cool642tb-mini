@@ -28,7 +28,7 @@
         };
 
         left {
-            bindings = <&mkp MB1>;
+            bindings = <&mkp LCLK>;
             key-positions = <18 19>;
         };
 
